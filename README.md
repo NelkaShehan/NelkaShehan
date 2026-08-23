@@ -31,13 +31,7 @@
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=NelkaShehan&show_icons=true&theme=dark" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NelkaShehan&layout=compact&theme=dark" alt="Top Languages" width="48%" />
 </p>
-<!-- GITHUB STATS CARDS -->
-## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=NelkaShehan&show_icons=true&theme=dark" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=NelkaShehan&layout=compact&theme=dark&hide_progress=false" alt="Top Languages" width="48%" />
-</p>
 
 ---
 
